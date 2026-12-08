@@ -83,55 +83,105 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=DCOFBETE
 
+[Document3]
+DocumentPath=CAMtastic1.Cam
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=
+
+[Document4]
+DocumentPath=CAMtastic2.Cam
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=
+
 [GeneratedDocument1]
 DocumentPath=Project Outputs for E73_E22_1W\Design Rule Check - E73N30.html
 DItemRevisionGUID=
 
 [GeneratedDocument2]
-DocumentPath=Project Outputs for E73_E22_1W\E73N30.EXTREP
+DocumentPath=Project Outputs for E73_E22_1W\E73N30-RoundHoles.TXT
 DItemRevisionGUID=
 
 [GeneratedDocument3]
-DocumentPath=Project Outputs for E73_E22_1W\E73N30.GBL
+DocumentPath=Project Outputs for E73_E22_1W\E73N30-SlotHoles.TXT
 DItemRevisionGUID=
 
 [GeneratedDocument4]
-DocumentPath=Project Outputs for E73_E22_1W\E73N30.GBO
+DocumentPath=Project Outputs for E73_E22_1W\E73N30.DRR
 DItemRevisionGUID=
 
 [GeneratedDocument5]
-DocumentPath=Project Outputs for E73_E22_1W\E73N30.GBP
+DocumentPath=Project Outputs for E73_E22_1W\E73N30.EXTREP
 DItemRevisionGUID=
 
 [GeneratedDocument6]
-DocumentPath=Project Outputs for E73_E22_1W\E73N30.GBS
+DocumentPath=Project Outputs for E73_E22_1W\E73N30.GBL
 DItemRevisionGUID=
 
 [GeneratedDocument7]
-DocumentPath=Project Outputs for E73_E22_1W\E73N30.GKO
+DocumentPath=Project Outputs for E73_E22_1W\E73N30.GBO
 DItemRevisionGUID=
 
 [GeneratedDocument8]
-DocumentPath=Project Outputs for E73_E22_1W\E73N30.GM
+DocumentPath=Project Outputs for E73_E22_1W\E73N30.GBP
 DItemRevisionGUID=
 
 [GeneratedDocument9]
-DocumentPath=Project Outputs for E73_E22_1W\E73N30.GTL
+DocumentPath=Project Outputs for E73_E22_1W\E73N30.GBS
 DItemRevisionGUID=
 
 [GeneratedDocument10]
-DocumentPath=Project Outputs for E73_E22_1W\E73N30.GTO
+DocumentPath=Project Outputs for E73_E22_1W\E73N30.GKO
 DItemRevisionGUID=
 
 [GeneratedDocument11]
-DocumentPath=Project Outputs for E73_E22_1W\E73N30.GTP
+DocumentPath=Project Outputs for E73_E22_1W\E73N30.GM
 DItemRevisionGUID=
 
 [GeneratedDocument12]
-DocumentPath=Project Outputs for E73_E22_1W\E73N30.GTS
+DocumentPath=Project Outputs for E73_E22_1W\E73N30.GTL
 DItemRevisionGUID=
 
 [GeneratedDocument13]
+DocumentPath=Project Outputs for E73_E22_1W\E73N30.GTO
+DItemRevisionGUID=
+
+[GeneratedDocument14]
+DocumentPath=Project Outputs for E73_E22_1W\E73N30.GTP
+DItemRevisionGUID=
+
+[GeneratedDocument15]
+DocumentPath=Project Outputs for E73_E22_1W\E73N30.GTS
+DItemRevisionGUID=
+
+[GeneratedDocument16]
+DocumentPath=Project Outputs for E73_E22_1W\E73N30.LDP
+DItemRevisionGUID=
+
+[GeneratedDocument17]
 DocumentPath=Project Outputs for E73_E22_1W\E73N30.REP
 DItemRevisionGUID=
 
@@ -428,6 +478,10 @@ OutputName8=NC Drill Files
 OutputDocumentPath8=
 OutputVariantName8=
 OutputDefault8=0
+Configuration8_Name1=ForceUpdateSettings
+Configuration8_Item1=False
+Configuration8_Name2=OutputConfigurationParameter1
+Configuration8_Item2=BoardEdgeRoutToolDia=2000000|GenerateBoardEdgeRout=False|GenerateDrilledSlotsG85=False|GenerateEIADrillFile=False|GenerateSeparatePlatedNonPlatedFiles=False|GenerateSeparateViaTypeFiles=False|GenerateToolsByDrillSymbols=False|NumberOfDecimals=2|NumberOfUnits=4|OptimizeChangeLocationCommands=True|OriginPosition=Relative|Record=DrillView|Units=Metric|ZeroesMode=SuppressTrailingZeroes|DocumentPath=D:\RFprojects\LORA_HW\E73_E22_1W\E73N30.PcbDoc
 OutputType9=ODB
 OutputName9=ODB++ Files
 OutputDocumentPath9=

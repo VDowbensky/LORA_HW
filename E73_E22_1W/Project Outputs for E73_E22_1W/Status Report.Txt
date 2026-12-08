@@ -1,21 +1,13 @@
-Output: Gerber Files
-Type  : Gerber
-From  : Variant [[No Variations]] of Project [E73_E22_1W.PrjPcb]
-   Generated File[E73N30.GTO]
-   Generated File[E73N30.GTP]
-   Generated File[E73N30.GTS]
-   Generated File[E73N30.GTL]
-   Generated File[E73N30.GBL]
-   Generated File[E73N30.GBS]
-   Generated File[E73N30.GBP]
-   Generated File[E73N30.GBO]
-   Generated File[E73N30.GKO]
-   Generated File[E73N30.GM]
-   Generated File[E73N30.EXTREP]
-   Generated File[E73N30.REP]
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [E73_E22_1W.PrjPcb]
+   Generated File[E73N30-RoundHoles.TXT]
+   Generated File[E73N30-SlotHoles.TXT]
+   Generated File[E73N30.LDP]
+   Generated File[E73N30.DRR]
 
 
-Files Generated   : 12
+Files Generated   : 4
 Documents Printed : 0
 
-Finished Output Generation At 4:37:59 pm On 7 Dec 2026
+Finished Output Generation At 1:29:15 pm On 8 Dec 2026
